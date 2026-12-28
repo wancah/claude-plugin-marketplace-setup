@@ -1,0 +1,5 @@
+# render output: rebuilt by build.sh
+in-the-picture/out/
+node_modules/
+.venv/
+.env*
